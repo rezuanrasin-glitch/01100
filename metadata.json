@@ -1,0 +1,6 @@
+{
+  "name": "Grab What You Love",
+  "description": "An elegant, high-end online boutique and jewelry studio offering luxury handcrafted metals, ethical diamonds, and a bespoke AI-powered jewelry stylist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-brand: "Cinzel", "Cinzel Decorative", Georgia, serif;
+
+  --color-gold-50: #fff5f3;
+  --color-gold-100: #fbdcd7;
+  --color-gold-200: #f6c4bc;
+  --color-gold-300: #e79e8c;
+  --color-gold-400: #d27c67;
+  --color-gold-500: #c57662; /* Bespoke Rose Gold Pink */
+  --color-gold-600: #aa5a48;
+  --color-gold-700: #893d2c;
+
+  --color-luxury-charcoal: #1c100e;
+  --color-luxury-cream: #fefcfb;
+}
+
+/* Custom visual utilities to matches Aura's elite design language */
+@utility text-shimmer {
+  background: linear-gradient(to right, #c57662 20%, #f6c4bc 40%, #c57662 60%, #f6c4bc 80%, #c57662 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shine 6s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+/* Smooth customized ambient scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #fefcfb;
+}
+::-webkit-scrollbar-thumb {
+  background: #e79e8c;
+  border-radius: 9px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c57662;
+}
+
+/* Base custom styles to reinforce high-contrast aesthetic */
+body {
+  background-color: #fbfbfa;
+  color: #1a1a1a;
+  font-family: var(--font-sans);
+}
+
+/* Image zoom effect on hover */
+.zoom-trigger:hover img {
+  transform: scale(1.05);
+}
